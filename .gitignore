@@ -218,3 +218,4 @@ build.env
 frontend/coverage/
 
 # End of https://www.toptal.com/developers/gitignore/api/django,windows
+skills-lock.json
