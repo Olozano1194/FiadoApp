@@ -1,7 +1,20 @@
-# FiadoApp 🏪
+# FiadoApp
 
 Sistema POS (Punto de Venta) para tiendas de barrio con gestión de **fiado** (crédito),
 inventario, clientes, reportes semanales y exportación de datos.
+
+---
+
+## Demo Visual
+
+| Módulo | Vista |
+|--------|-------|
+| **Login** | ![Login](./imgReadme/Login.png) |
+| **Home** | ![Home](./imgReadme/Home.png) |
+| **Inventario** | ![Inventario](./imgReadme/Inventario.png) |
+| **Cerrar Turno** | ![cerrarTurno](./imgReadme/Cerrar_Turno.png) |
+| **Reportes** | ![Reportes](./imgReadme/Reportes.png) ||
+| **Fiados** | ![Fiados](./imgReadme/Fiados.png) |
 
 ---
 
@@ -211,7 +224,7 @@ FiadoApp/
 
 ## Features Principales
 
-### 🏪 POS / Venta Rápida
+### POS / Venta Rápida
 - Búsqueda y filtro de productos por categoría
 - Carrito lateral con controles de cantidad (+/-)
 - Métodos de pago: **Efectivo** o **Crédito (Fiado)**
@@ -219,34 +232,34 @@ FiadoApp/
 - Bloqueo pesimista con `select_for_update()` para evitar race conditions
 - Comprobante post-venta
 
-### 👥 Clientes
+### Clientes
 - CRUD completo con búsqueda
 - Límite de crédito por cliente
 - Registro de pagos con validación (no permite pagar más de la deuda)
 - Badge "DEUDOR" en clientes con deuda > 0
 - Resumen de cobros: total por cobrar, clientes con deuda, cobros de hoy
 
-### 📦 Inventario
+### Inventario
 - CRUD de productos
 - Categorización
 - Stock mínimo + alerta de stock bajo
 - Imagen por archivo o URL
 - Código de barras
 
-### 📊 Reportes
+### Reportes
 - Stats semanales con navegación (semana anterior/siguiente)
 - Gráfico de barras interactivo con alturas proporcionales (click para ver detalle por día)
 - Producto estrella de la semana con imagen (si existe)
 - Tendencia vs semana anterior (porcentaje o multiplicador)
 - Feed de actividad reciente (ventas + pagos)
 
-### 📈 Dashboard
+### Dashboard
 - Cards de resumen: ventas del día, fiado pendiente, stock bajo
 - Tabla de ventas recientes con total
 - Notificaciones combinadas (stock bajo, deudores, resumen)
 - FAB Speed Dial con acciones rápidas
 
-### ⚙️ Ajustes
+### Ajustes
 - Cambio de contraseña
 - Perfil de usuario
 - Exportación de datos a Excel (clientes, productos, ventas)
@@ -326,7 +339,7 @@ FiadoApp/
 
 ---
 
-## 🖥️ Desktop Packaging con Tauri v2
+## Desktop Packaging con Tauri v2
 
 FiadoApp se empaqueta como aplicación de escritorio nativa para Windows usando **Tauri v2**. El frontend React + Vite se renderiza en WebView2, y el backend Django corre como proceso sidecar.
 
